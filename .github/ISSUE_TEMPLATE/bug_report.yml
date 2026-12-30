@@ -1,0 +1,48 @@
+name: Bug report
+description: Report reproducible incorrect behavior in Crate.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use fictional filenames and a minimal disposable Music folder. Remove private paths, usernames, serial numbers, real metadata and album art. For security concerns, follow SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Crate release or commit
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: macOS version, filesystem, and player/firmware version if applicable. Include Swift version for build issues.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Describe fixture structure, relevant tags, and exact numbered actions. Use fictional relative paths.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+      description: Include redacted errors and whether scanning, preview, export or playback failed. State whether any files changed unexpectedly.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed private data, credentials, copyrighted audio and original library records from this report.
+          required: true

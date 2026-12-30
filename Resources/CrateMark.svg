@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1350 1350" role="img" aria-labelledby="icon-title icon-description">
+  <title id="icon-title">Crate</title>
+  <desc id="icon-description">แผ่นเสียงและซีดีซ้อนอยู่หลังเทปคาสเซ็ตสีงาช้างกับเครื่องเล่น MP3 สีเขียวมิ้นต์</desc>
+  <defs>
+    <linearGradient id="petrol" x1="0" y1="0" x2=".65" y2="1">
+      <stop stop-color="#57BFB2"/><stop offset=".16" stop-color="#096260"/>
+      <stop offset=".4" stop-color="#004C4A"/><stop offset=".82" stop-color="#003E40"/><stop offset="1" stop-color="#004849"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".45" y2="1">
+      <stop stop-color="#CEFFEF" stop-opacity=".98"/><stop offset=".26" stop-color="#6BFFEE" stop-opacity=".19"/>
+      <stop offset=".75" stop-color="#034648" stop-opacity=".22"/><stop offset="1" stop-color="#002B2E" stop-opacity=".82"/>
+    </linearGradient>
+    <radialGradient id="shade">
+      <stop stop-color="#001315" stop-opacity=".8"/><stop offset=".74" stop-color="#001315" stop-opacity=".64"/>
+      <stop offset="1" stop-color="#001315" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="disc-edge" x1=".22" y1="0" x2=".79" y2=".92">
+      <stop stop-color="#ECFFFE"/><stop offset=".13" stop-color="#83DFCC"/><stop offset=".5" stop-color="#2D736C"/><stop offset="1" stop-color="#122D32"/>
+    </linearGradient>
+    <linearGradient id="vinyl-face" x1="0" y1=".3" x2="1" y2=".74">
+      <stop stop-color="#23262D"/><stop offset=".35" stop-color="#18191F"/><stop offset=".55" stop-color="#15161C"/>
+      <stop offset=".85" stop-color="#36363A"/><stop offset="1" stop-color="#181A20"/>
+    </linearGradient>
+    <linearGradient id="vinyl-glint" x1="0" y1=".83" x2=".94" y2=".17">
+      <stop stop-color="#D9DFEF" stop-opacity="0"/><stop offset=".39" stop-color="#E5E8F2" stop-opacity="0"/>
+      <stop offset=".495" stop-color="#D8DBEC" stop-opacity=".20"/><stop offset=".54" stop-color="#D8DBEC" stop-opacity=".04"/>
+      <stop offset=".68" stop-color="#D8DBEC" stop-opacity="0"/><stop offset="1" stop-color="#040714" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="grooves" x1=".02" y1=".3" x2=".85" y2=".75">
+      <stop stop-color="#AEB2C2" stop-opacity=".24"/><stop offset=".15" stop-color="#FAF8FF" stop-opacity=".9"/>
+      <stop offset=".38" stop-color="#F3F3FB" stop-opacity=".05"/><stop offset=".66" stop-color="#E7E6E6" stop-opacity=".055"/>
+      <stop offset=".95" stop-color="#F0E4CE" stop-opacity=".76"/>
+    </linearGradient>
+    <linearGradient id="orange" x1=".16" y1="0" x2=".89" y2="1">
+      <stop stop-color="#FF9B35"/><stop offset=".44" stop-color="#FF751E"/><stop offset=".78" stop-color="#F75B11"/><stop offset="1" stop-color="#EA4E0A"/>
+    </linearGradient>
+    <linearGradient id="disc-metal" x1=".11" y1="0" x2=".88" y2="1">
+      <stop stop-color="#E3F1F8"/><stop offset=".28" stop-color="#B8CDE7"/><stop offset=".52" stop-color="#F1F2FA"/>
+      <stop offset=".77" stop-color="#A3B2CE"/><stop offset="1" stop-color="#DBE6F6"/>
+    </linearGradient>
+    <linearGradient id="aqua" x1="0" y1="0" x2="1" y2=".62">
+      <stop stop-color="#D5FCFA"/><stop offset=".55" stop-color="#9BD3FC"/><stop offset="1" stop-color="#B9E4FF"/>
+    </linearGradient>
+    <linearGradient id="mint" x1=".15" y1=".6" x2=".88" y2=".25">
+      <stop stop-color="#CDFDEF"/><stop offset=".51" stop-color="#B5FFD9"/><stop offset="1" stop-color="#BBD8E7"/>
+    </linearGradient>
+    <linearGradient id="lilac" x1=".15" y1="0" x2=".95" y2=".72">
+      <stop stop-color="#B4B7F0"/><stop offset=".51" stop-color="#EDC0FF"/><stop offset="1" stop-color="#D7B1FB"/>
+    </linearGradient>
+    <linearGradient id="pearl" x1="0" x2=".88" y2=".88">
+      <stop stop-color="white"/><stop offset=".38" stop-color="#E0EBFF"/><stop offset=".59" stop-color="#B9BFDA"/><stop offset="1" stop-color="#F1FDFF"/>
+    </linearGradient>
+    <linearGradient id="hub" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#002629"/><stop offset=".8" stop-color="#004C4B"/><stop offset="1" stop-color="#005A57"/>
+    </linearGradient>
+    <linearGradient id="shell-edge" x1=".23" y1="0" x2=".3" y2="1">
+      <stop stop-color="#FFFEF8"/><stop offset=".67" stop-color="#F7E5CE"/><stop offset=".93" stop-color="#D4C3AB"/><stop offset="1" stop-color="#A99274"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2=".92" y2="1">
+      <stop stop-color="#FFF8E9"/><stop offset=".28" stop-color="#FCECD4"/><stop offset=".55" stop-color="#FFF5E2"/><stop offset="1" stop-color="#E6CCAA"/>
+    </linearGradient>
+    <linearGradient id="recess" x1="0" x2=".9" y2=".52">
+      <stop stop-color="#3C4047"/><stop offset=".52" stop-color="#23262C"/><stop offset="1" stop-color="#11151B"/>
+    </linearGradient>
+    <linearGradient id="tape" x1=".86" y1=".3" x2=".34" y2="1">
+      <stop stop-color="#3B3E42"/><stop offset=".5" stop-color="#505056"/><stop offset="1" stop-color="#36383F"/>
+    </linearGradient>
+    <linearGradient id="gloss" x2=".2" y2="1">
+      <stop stop-color="white" stop-opacity=".98"/><stop offset=".41" stop-color="white" stop-opacity=".13"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="metal-edge" x1=".38" y1="0" x2=".63" y2="1">
+      <stop stop-color="#C2FFF1"/><stop offset=".12" stop-color="#7DE5C1"/><stop offset=".53" stop-color="#1CA389"/><stop offset=".95" stop-color="#08735F"/><stop offset="1" stop-color="#00554E"/>
+    </linearGradient>
+    <linearGradient id="sea-glass" x1=".12" y1=".04" x2=".94" y2=".95">
+      <stop stop-color="#94F8D2"/><stop offset=".44" stop-color="#68E3BE"/><stop offset=".9" stop-color="#42CAA7"/><stop offset="1" stop-color="#37B599"/>
+    </linearGradient>
+    <linearGradient id="oled" x1=".1" y1="0" x2=".79" y2="1">
+      <stop stop-color="#40444C"/><stop offset=".55" stop-color="#20242B"/><stop offset="1" stop-color="#11171A"/>
+    </linearGradient>
+    <linearGradient id="led" x1="0" y1="0" x2=".42" y2="1">
+      <stop stop-color="#BBFFDC"/><stop offset="1" stop-color="#79F6C2"/>
+    </linearGradient>
+    <linearGradient id="wheel" x1=".2" y1="0" x2=".92" y2="1">
+      <stop stop-color="#FFFFF7"/><stop offset=".66" stop-color="#F9EFDE"/><stop offset="1" stop-color="#EADFCB"/>
+    </linearGradient>
+  </defs>
+  <g id="crate" transform="translate(51 41)">
+    <g id="background">
+      <path fill="url(#petrol)" stroke="url(#rim)" stroke-width="5" d="M390 78 H858 C969 78 1020 91 1067 121 C1103 143 1133 176 1152 217 C1171 258 1180 311 1180 400 V868 C1180 979 1167 1030 1137 1077 C1115 1113 1082 1143 1041 1162 C1000 1181 947 1190 858 1190 H390 C279 1190 228 1177 181 1147 C145 1125 115 1092 96 1051 C77 1010 68 957 68 868 V400 C68 289 81 238 111 191 C133 155 166 125 207 106 C248 87 301 78 390 78 Z"/>
+      <ellipse cx="621" cy="987" rx="484" ry="155" fill="url(#shade)" opacity=".77"/>
+    </g>
+    <g id="vinyl">
+      <title>Vinyl</title>
+      <circle cx="498" cy="506" r="377" fill="url(#shade)"/>
+      <circle cx="496" cy="488" r="332" fill="url(#disc-edge)"/>
+      <circle cx="496" cy="488" r="324" fill="url(#vinyl-face)"/>
+      <circle cx="496" cy="488" r="324" fill="url(#vinyl-glint)"/>
+      <path d="M496 488 L241 289 A324 324 0 0 1 399 179 Z" fill="url(#gloss)" opacity=".06"/>
+      <g fill="none" stroke="url(#grooves)" stroke-width="4">
+        <circle cx="496" cy="488" r="273"/>
+        <circle cx="496" cy="488" r="230"/>
+        <circle cx="496" cy="488" r="187"/>
+      </g>
+      <circle cx="496" cy="488" r="129" fill="#0B0E14"/>
+      <circle cx="496" cy="488" r="126" fill="url(#orange)" stroke="url(#gloss)" stroke-width="2"/>
+      <circle cx="496" cy="489" r="21" fill="#FFAB57"/>
+      <circle cx="496" cy="486" r="20" fill="url(#hub)"/>
+    </g>
+    <g id="compact-disc" transform="translate(4 -11)">
+      <title>CD</title>
+      <circle cx="834" cy="494" r="267" fill="url(#shade)" opacity=".76"/>
+      <circle cx="835" cy="483" r="236" fill="url(#pearl)"/>
+      <circle cx="835" cy="481" r="231" fill="url(#disc-metal)"/>
+      <g transform="translate(835 481)">
+        <path fill="url(#aqua)" d="M0 0 L-225.95 -42.72 A230 230 0 0 1 -154 -170.83 Z"/>
+        <path fill="url(#mint)" d="M0 0 L-154 -170.83 A230 230 0 0 1 -64 -220.92 Z"/>
+        <path fill="url(#lilac)" d="M0 0 L117 -198.01 A230 230 0 0 1 201 -111.79 Z"/>
+        <path fill="url(#aqua)" d="M0 0 L221.1 63.36 A230 230 0 0 1 162.63 162.63 Z"/>
+        <path fill="url(#mint)" d="M0 0 L162.63 162.63 A230 230 0 0 1 80 215.64 Z"/>
+        <path fill="url(#lilac)" d="M0 0 L-110 201.99 A230 230 0 0 1 -197.5 117.87 Z"/>
+      </g>
+      <circle cx="835" cy="481" r="231" fill="none" stroke="url(#gloss)" stroke-width="6"/>
+      <circle cx="835" cy="481" r="76" fill="url(#pearl)" stroke="#FFFFFF" stroke-opacity=".84" stroke-width="3"/>
+      <circle cx="835" cy="481" r="72" fill="none" stroke="#839AAE" stroke-opacity=".32" stroke-width="2"/>
+      <circle cx="835" cy="481" r="47" fill="#F7FBFF"/>
+      <circle cx="835" cy="481" r="43" fill="url(#hub)"/>
+    </g>
+    <g id="cassette-tape" transform="translate(465 849) rotate(-6) translate(-282 -186)">
+      <title>Cassette tape</title>
+      <g id="tape-shadow" fill="#001419">
+        <rect x="-15" y="-6" width="594" height="403" rx="73" opacity="0.0060"/>
+        <rect x="-13.5" y="-4.5" width="591" height="400" rx="71.5" opacity="0.0125"/>
+        <rect x="-12" y="-3" width="588" height="397" rx="70" opacity="0.0190"/>
+        <rect x="-10.5" y="-1.5" width="585" height="394" rx="68.5" opacity="0.0255"/>
+        <rect x="-9" y="0" width="582" height="391" rx="67" opacity="0.0320"/>
+        <rect x="-7.5" y="1.5" width="579" height="388" rx="65.5" opacity="0.0385"/>
+        <rect x="-6" y="3" width="576" height="385" rx="64" opacity="0.0450"/>
+        <rect x="-4.5" y="4.5" width="573" height="382" rx="62.5" opacity="0.0515"/>
+        <rect x="-3" y="6" width="570" height="379" rx="61" opacity="0.0580"/>
+        <rect x="-1.5" y="7.5" width="567" height="376" rx="59.5" opacity="0.0645"/>
+        <rect x="0" y="9" width="564" height="373" rx="58" opacity="0.0710"/>
+      </g>
+      <rect width="564" height="373" rx="58" fill="url(#shell-edge)"/>
+      <rect x="6" y="3" width="552" height="356" rx="53" fill="url(#ivory)" stroke="url(#gloss)" stroke-width="5"/>
+      <rect x="60" y="68" width="444" height="138" rx="69" fill="#FFFFFB"/>
+      <rect x="60" y="67" width="444" height="135" rx="67.5" fill="url(#recess)"/>
+      <path d="M154 101 H413 V137 H154 Z" fill="url(#tape)" opacity=".86"/>
+      <g id="spool-left" transform="translate(156 136)">
+        <circle r="57" cy="3" fill="#090F11" opacity=".65"/>
+        <circle r="55" fill="url(#ivory)" stroke="#FFFBED" stroke-width="2.5"/>
+        <circle r="29" fill="#15191F"/>
+        <path fill="#15191F" d="M-10 -42 Q0 -45 10 -42 L9 -26 H-9 Z M-10 42 Q0 45 10 42 L9 26 H-9 Z"/>
+        <path transform="rotate(60)" fill="#15191F" d="M-10 -42 Q0 -45 10 -42 L9 -26 H-9 Z M-10 42 Q0 45 10 42 L9 26 H-9 Z"/>
+        <path transform="rotate(120)" fill="#15191F" d="M-10 -42 Q0 -45 10 -42 L9 -26 H-9 Z M-10 42 Q0 45 10 42 L9 26 H-9 Z"/>
+      </g>
+      <g id="spool-right" transform="translate(408 136)">
+        <circle r="57" cy="3" fill="#090F11" opacity=".65"/>
+        <circle r="55" fill="url(#ivory)" stroke="#FFFBED" stroke-width="2.5"/>
+        <circle r="29" fill="#15191F"/>
+        <path fill="#15191F" d="M-10 -42 Q0 -45 10 -42 L9 -26 H-9 Z M-10 42 Q0 45 10 42 L9 26 H-9 Z"/>
+        <path transform="rotate(60)" fill="#15191F" d="M-10 -42 Q0 -45 10 -42 L9 -26 H-9 Z M-10 42 Q0 45 10 42 L9 26 H-9 Z"/>
+        <path transform="rotate(120)" fill="#15191F" d="M-10 -42 Q0 -45 10 -42 L9 -26 H-9 Z M-10 42 Q0 45 10 42 L9 26 H-9 Z"/>
+      </g>
+      <path d="M0 226 H564 V262 H0 Z" fill="#FFFAEF"/>
+      <path d="M0 228 H564 V260 H0 Z" fill="url(#orange)"/>
+      <path d="M0 228 H15 V260 H0 Z" fill="#DD5110" opacity=".66"/>
+      <path fill="#B83E0A" d="M68 373 L108 288 Q112 280 125 280 H439 Q451 280 456 288 L496 373 Z"/>
+      <path fill="url(#orange)" d="M74 360 L108 288 Q112 277 125 277 H439 Q451 277 456 288 L490 360 Z"/>
+      <g fill="#FFEDD2" stroke="#FFF6DF" stroke-width="2">
+        <circle cx="174" cy="316" r="16"/><circle cx="282" cy="316" r="16"/><circle cx="390" cy="316" r="16"/>
+      </g>
+    </g>
+    <g id="mp3-player" transform="translate(872 831) rotate(10) translate(-166 -245)">
+      <title>MP3 player</title>
+      <g id="player-shadow" fill="#001419">
+        <rect x="-19" y="-6" width="362" height="520" rx="66" opacity="0.0060"/>
+        <rect x="-17.5" y="-4.5" width="359" height="517" rx="64.5" opacity="0.0125"/>
+        <rect x="-16" y="-3" width="356" height="514" rx="63" opacity="0.0190"/>
+        <rect x="-14.5" y="-1.5" width="353" height="511" rx="61.5" opacity="0.0255"/>
+        <rect x="-13" y="0" width="350" height="508" rx="60" opacity="0.0320"/>
+        <rect x="-11.5" y="1.5" width="347" height="505" rx="58.5" opacity="0.0385"/>
+        <rect x="-10" y="3" width="344" height="502" rx="57" opacity="0.0450"/>
+        <rect x="-8.5" y="4.5" width="341" height="499" rx="55.5" opacity="0.0515"/>
+        <rect x="-7" y="6" width="338" height="496" rx="54" opacity="0.0580"/>
+        <rect x="-5.5" y="7.5" width="335" height="493" rx="52.5" opacity="0.0645"/>
+        <rect x="-4" y="9" width="332" height="490" rx="51" opacity="0.0710"/>
+      </g>
+      <rect width="332" height="490" rx="51" fill="url(#metal-edge)"/>
+      <rect x="3" y="3" width="320" height="473" rx="47" fill="url(#sea-glass)" stroke="url(#gloss)" stroke-width="5"/>
+      <rect x="35" y="36" width="258" height="162" rx="24" fill="#C3FBE3"/>
+      <rect x="35" y="34" width="258" height="161" rx="24" fill="#0C191D"/>
+      <rect x="37" y="37" width="254" height="156" rx="22" fill="url(#oled)"/>
+      <g id="equalizer" fill="url(#led)">
+        <rect x="82" y="129" width="31" height="32" rx="7"/>
+        <rect x="126" y="112" width="31" height="49" rx="7"/>
+        <rect x="170" y="94" width="31" height="67" rx="7"/>
+        <rect x="214" y="74" width="31" height="87" rx="7"/>
+      </g>
+      <circle cx="167" cy="345" r="129" fill="url(#shade)" opacity=".45"/>
+      <circle cx="164" cy="339" r="110" fill="#349779"/>
+      <circle cx="164" cy="335" r="109" fill="url(#wheel)" stroke="url(#gloss)" stroke-width="4"/>
+      <circle cx="164" cy="336" r="54" fill="#FFFEF8"/>
+      <circle cx="164" cy="334" r="52" fill="url(#sea-glass)"/>
+      <path d="M149 310 Q149 305 154 308 L190 331 Q195 334 190 337 L154 360 Q149 363 149 357 Z" fill="url(#oled)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+name: Feature or improvement
+description: Propose an improvement to a Crate workflow.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What task are you trying to complete?
+      description: Describe the current workflow, the constraint and the target device or folder if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: Proposed improvement and acceptance
+      description: Describe observable behavior that would make the task easier, including any write or overwrite considerations.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example or workaround
+      description: Use fictional relative paths or metadata. Avoid original library content or personal information.
+    validations:
+      required: false
